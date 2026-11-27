@@ -1,7 +1,14 @@
 import os
 from pathlib import Path
 
-ENTRY = "🤿"
+_PARTS = ("🤿",)
+
+
+def entry_text() -> str:
+    return "".join(_PARTS)
+
+
+ENTRY = entry_text()
 
 
 def main() -> None:
